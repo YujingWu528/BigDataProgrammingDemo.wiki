@@ -29,3 +29,8 @@ Need to download 2 datasets - Films and Books. Then create instance direction an
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%206/5-3.png)
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%206/5-4.png)
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%206/5-5.png)
+## Limitations:
+After edited schema.xml, it is failed to upload the fields on webpage.
+## Reference:
+[http://www.solrtutorial.com/schema-xml.html](http://www.solrtutorial.com/schema-xml.html)
+[https://blog.csdn.net/loumoxiaozi/article/details/81186916](https://blog.csdn.net/loumoxiaozi/article/details/81186916)
