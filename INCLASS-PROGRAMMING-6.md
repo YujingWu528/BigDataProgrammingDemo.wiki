@@ -12,5 +12,5 @@ Parallel Indexing - Solr and Lucene
 ## Task 1:
 ### Create instance direction and collection for Films Dataset and excute any 5 queries on the given dataset. 
 
-Task 2:
+## Task 2:
 ### Create instance direction and collection for Books Dataset and excute any 5 queries on the given dataset. 
