@@ -9,8 +9,11 @@ Parallel Indexing - Solr and Lucene
 2. Cloudera
 3. Terminal
 4. Solr
+## Features:
+Need to download 2 datasets - Films and Books. Then create instance direction and collection for both two datasets. Finally excute any 5 queries on both two datasets.
 ## Task 1:
 ### Create instance direction and collection for Films Dataset and excute any 5 queries on the given dataset. 
+![](ICP 6/1.png)
 ![](ICP 6/1.png)
 ![](ICP 6/2.png)
 ![](ICP 6/3.png)
