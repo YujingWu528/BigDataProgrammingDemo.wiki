@@ -11,19 +11,19 @@ Parallel Indexing - Solr and Lucene
 4. Solr
 ## Task 1:
 ### Create instance direction and collection for Films Dataset and excute any 5 queries on the given dataset. 
-ICP 6/1.png
-ICP 6/2.png
-ICP 6/3.png
-ICP 6/3-1.png
-ICP 6/3-2.png
-ICP 6/3-3.png
-ICP 6/3-4.png
-ICP 6/3-5.png
+![](ICP 6/1.png)
+![](ICP 6/2.png)
+![](ICP 6/3.png)
+![](ICP 6/3-1.png)
+![](ICP 6/3-2.png)
+![](ICP 6/3-3.png)
+![](ICP 6/3-4.png)
+![](ICP 6/3-5.png)
 ## Task 2:
 ### Create instance direction and collection for Books Dataset and excute any 5 queries on the given dataset. 
-ICP 6/4.png
-ICP 6/5-1.png
-ICP 6/5-2.png
-ICP 6/5-3.png
-ICP 6/5-4.png
-ICP 6/5-5.png
+![](ICP 6/4.png)
+![](ICP 6/5-1.png)
+![](ICP 6/5-2.png)
+![](ICP 6/5-3.png)
+![](ICP 6/5-4.png)
+![](ICP 6/5-5.png)
