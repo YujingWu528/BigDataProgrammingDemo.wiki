@@ -24,6 +24,7 @@ IntelliJ
 3.Check for Duplicate records in the dataset.
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2010/1-4-1.png)
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2010/1-4-2.png)
+
 4.Apply Union operation on the dataset and order the output by CountryName alphabetically. 
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2010/1-5-1.png)
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2010/1-5-2.png)
@@ -37,6 +38,7 @@ IntelliJ
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2010/2-2-1.png)
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2010/2-2-2.png)
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2010/2-2-3.png)
+
 2.Write a query to fetch 13th Row in the dataset. 
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2010/2-3-1.png)
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2010/2-3-2.png)
