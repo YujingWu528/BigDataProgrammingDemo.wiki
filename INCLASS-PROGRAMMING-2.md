@@ -28,6 +28,7 @@ Run WordCount class from terminal. Word count class takes input file and calls "
 ### 3. Task 2
 Make changes to map function by adding logic which will only map words which starts with leading "a". 
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%202/2.jpg)
+
 View the output file. 
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%202/3.jpg)
 ### 4. Bonus
