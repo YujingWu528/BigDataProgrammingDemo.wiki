@@ -12,19 +12,32 @@ Secondary sorting is used to sort the values in the reducer phase. Take any inpu
 ## Features
 ### 1. Task 1
 Read input file. 
+
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%208/1-1.jpg)
+
 Split line by space and map each word inside Map. Perform Reduce part to count number of words. 
+
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%208/1-2.jpg)
+
 Output file. 
+
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%208/1-3.jpg)
+
 ### 2. Task 2
 Read input file. 
+
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%208/2-1.jpg)
+
 Separate file by comma and map two values. And them group it by key and map it. 
+
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%208/2-2.jpg)
+
 Output file. 
+
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%208/2-3.jpg)
+
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%208/2-4.jpg)
+
 ## Reference
 1. https://stdatalabs.com/2017/02/mapreduce-vs-spark-secondary-sor/
 2. https://www.quora.com/What-is-secondary-sort-in-Hadoop-and-how-does-it-work
