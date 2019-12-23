@@ -19,6 +19,7 @@ First we need to run stream reader class and then log generator class, so stream
 Log file generation, which reads text file line by line and generated log file to desired "log" folder. 
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2011/1-1.png)
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2011/1-2.png)
+
 Stream log reader and word counting. 
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2011/1-3.png)
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2011/1-4.png)
