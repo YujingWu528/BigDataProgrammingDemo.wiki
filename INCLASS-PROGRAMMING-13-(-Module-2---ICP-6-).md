@@ -23,6 +23,5 @@ Save graphs generated to a file.
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2013/5-1.png)
 ![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%2013/5-2.png)
 ## Reference
-https://stackoverflow.com/questions/37146816/spark-scala-graphx-shortest-path-between-two-vertices
-
-http://note.yuhc.me/2015/03/graphx-triangle-count-label-propagation/
+1. https://stackoverflow.com/questions/37146816/spark-scala-graphx-shortest-path-between-two-vertices
+2. http://note.yuhc.me/2015/03/graphx-triangle-count-label-propagation/
