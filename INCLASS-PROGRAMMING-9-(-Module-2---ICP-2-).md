@@ -30,6 +30,6 @@ DFS:
 
 Output: 
 
-![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%209/2-2.jpg)
+![](https://github.com/YujingWu528/BigDataProgrammingDemo/blob/master/ICP%209/2-2.png)
 ## Reference
 https://medium.com/basecs/deep-dive-through-a-graph-dfs-traversal-8177df5d0f13
